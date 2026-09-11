@@ -62,8 +62,7 @@ I believe in **learning by building**, and my GitHub reflects **real-world proje
 
 ## 🤝 Let’s Connect  
 
-- 💼 **LinkedIn:** https://www.linkedin.com/in/aniket-gaikwad-ai-ml/  
-- 💻 **GitHub:** https://github.com/aniketg18  
+- 💼 **LinkedIn:** https://www.linkedin.com/in/aniket-gaikwad-ai-ml/   
 - 📧 **Email:** aniketgaikwad1118@gmail.com  
 
 ---
