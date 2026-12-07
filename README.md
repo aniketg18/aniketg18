@@ -1,8 +1,8 @@
 # 👋 Hi, I’m Aniket Gaikwad  
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Analyst-📊-blue"/>
-  <img src="https://img.shields.io/badge/Data%20Scientist-🤖-green"/>
+  <img src="https://img.shields.io/badge/Data%20Scientist-📊-blue"/>
+  <img src="https://img.shields.io/badge/Data%20Analyst-🤖-green"/>
   <img src="https://img.shields.io/badge/Open%20to%20Opportunities-Yes-success"/>
 </p>
 
