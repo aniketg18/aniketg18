@@ -7,14 +7,14 @@
 </p>
 
 📍 India  
-🎓 Data Analyst | Aspiring Data Scientist  
+🎓 Aspiring Data Scientist | AI Engineer | Data Analyst 
 📊 Turning raw data into insights, predictions, and impact  
 
 ---
 
 ## 👨‍💻 About Me  
 
-I’m a **Data Analyst and Data Science fresher** with hands-on experience in **data analysis, visualization, and machine learning workflows**.  
+I’m a **Data Science and Data Analyst fresher** with hands-on experience in **data analysis, visualization, machine learning and artificial Intelligence workflows**.  
 I focus on understanding data **end-to-end** — from raw datasets to insights, models, and meaningful outcomes.
 
 I believe in **learning by building**, and my GitHub reflects **real-world projects** rather than just theory.
@@ -70,4 +70,4 @@ I believe in **learning by building**, and my GitHub reflects **real-world proje
 ### ⭐ Final Note  
 
 This profile reflects my **learning journey, hands-on projects, and growth mindset**.  
-I’m actively seeking opportunities as a **Data Analyst / Data Scientist** where I can learn, contribute, and grow with data.
+I’m actively seeking opportunities as a **Data Scientist/ AI Engineer /Data Analyst** where I can learn, contribute, and grow with data.
